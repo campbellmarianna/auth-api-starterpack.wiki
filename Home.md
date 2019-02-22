@@ -1,4 +1,4 @@
-# Custom API Proposal
+# Generated Custom API Idea
 
 ## What do you wish was easier? 
 Finding the commands needed to deploy your app via a particular deployment software (EX: Heroku, Serverless)
