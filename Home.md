@@ -12,3 +12,24 @@ Instead of people having to go to multiple sites to get commands to ship there a
 ## How could you make your colleagues' day more fun, interesting, or relevant? 
 My colleagues can still dig into those other sources if they need it, but they can initially go to one place to get the commands they need to deploy their app.
 
+# Technical
+## Models
+### README:
+* URL
+* publications
+* date added
+
+### User
+* createdAt
+* updatedAt
+* email
+* password
+* first name
+* last name
+
+### Publication
+* URL
+* date added
+
+### Statistics
+* number of times README searched
