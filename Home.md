@@ -17,6 +17,7 @@ My colleagues can still dig into those other sources if they need it, but they c
 ## Models
 ### README:
 * URL
+* description
 * publications
 * date added
 
@@ -28,9 +29,10 @@ My colleagues can still dig into those other sources if they need it, but they c
 * first name
 * last name
 
-### Publication
+### Articles
 * URL
 * date added
+* description
 
 ### Statistics
 * number of times README searched
